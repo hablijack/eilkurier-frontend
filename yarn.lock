@@ -2891,10 +2891,10 @@ chrome-trace-event@^1.0.2:
   resolved "https://registry.npmjs.org/chrome-trace-event/-/chrome-trace-event-1.0.3.tgz"
   integrity sha512-p3KULyQg4S7NIHixdwbGX+nFHkoBiA4YQmyWtjb8XngSKV124nJmRysgAeujbUVb15vh+RvFUfCPqU7rXk+hZg==
 
-chromedriver@159.0.0:
-  version "159.0.0"
-  resolved "https://registry.yarnpkg.com/chromedriver/-/chromedriver-159.0.0.tgz#41c0c5cdb92d817c161c9f26c5587595b181daa3"
-  integrity sha512-IJzc6RSTWD3aHwrA13dIPuaXoHvdFGtDeq2/e6mKoBZ769eaCx9PMi7gYpuiTwlnPWAL+RiGvV5lv+jilIVy9w==
+chromedriver@159.0.1:
+  version "159.0.1"
+  resolved "https://registry.yarnpkg.com/chromedriver/-/chromedriver-159.0.1.tgz#15a401b7051cb927b0ed1140a8fe063063113836"
+  integrity sha512-8LmpeuD2xVulbF3+N1uOFDt/pi6xLoyOLMwRu3woc/hJ11nJ9x+ciCKqdBFX/dsKlrB6HPqr/CFIR711kASP5g==
   dependencies:
     "@testim/chrome-version" "^1.1.4"
     adm-zip "^0.6.0"
