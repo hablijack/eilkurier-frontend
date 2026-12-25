@@ -26,7 +26,7 @@
     "webpack": "5.114.2"
   },
   "devDependencies": {
-    "chromedriver": "159.0.2",
+    "chromedriver": "159.0.3",
     "nightwatch": "3.16.0"
   }
 }
